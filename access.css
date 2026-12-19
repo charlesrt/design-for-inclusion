@@ -1,0 +1,568 @@
+/* access.css
+   Additions for WCAG 2.2 AAA. main.css is unchanged: this file only adds to it.
+   Colours come from the original palette in _wick/main.styl:
+   nightriver #1C2736, duskriver #384E6B, riverside #4C6A92, dayriver #ADBBCD, whitewater #F8FAFC */
+
+/* 1.4.6 Contrast (enhanced): riverside text is 5.3:1, so small text uses duskriver (8.1:1) */
+.heading-secondary,
+.dont,
+.heading-meta.dont {
+  color: #384E6B;
+}
+.quote,
+.band {
+  background: #384E6B;
+  color: #F8FAFC;
+}
+
+/* Header with shortcuts and the colours control */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  padding: 12px 0 0;
+  font-size: 1rem;
+}
+.site-header a {
+  display: inline-block;
+  padding: 10px 0;
+  color: #1C2736;
+}
+
+/* Links: underlined and dark enough (2.4.9, 1.4.1, 1.4.6) */
+a {
+  color: #1C2736;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+/* 2.4.13 Focus appearance: a 3px outline with a 2px gap, never colour alone */
+a:focus-visible,
+button:focus-visible,
+h2:focus-visible {
+  outline: 3px solid #1C2736;
+  outline-offset: 2px;
+}
+.band a:focus-visible,
+.quote a:focus-visible {
+  outline-color: #F8FAFC;
+}
+.tile a:focus-visible {
+  outline: 3px solid #F8FAFC;
+  outline-offset: 4px;
+}
+.tile:focus-within {
+  background: #1C2736;
+}
+.tile:focus-within a,
+.tile:focus-within a span {
+  color: #F8FAFC;
+}
+
+/* 1.4.8 Visual presentation: lines no longer than about 70 characters */
+.intro p,
+.more,
+.draft {
+  max-width: 34em;
+}
+main .container > p,
+main .container > ul {
+  font-size: 1.25rem;
+}
+
+/* Headings added for structure (2.4.10) */
+main h2 {
+  margin: 2rem 0 0.5rem;
+}
+.band h2 {
+  font-size: 1.5rem;
+  color: #F8FAFC;
+  padding-top: 1.5rem;
+}
+
+/* Do and don't pairs, now a real list */
+.pairs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pairs > li {
+  border-top: 1px solid #ADBBCD;
+  padding-bottom: 8px;
+}
+.pairs > li:first-child {
+  border-top: 0;
+}
+.more {
+  padding-left: 1.25em;
+}
+.more li {
+  margin-bottom: 0.75rem;
+}
+
+/* Grid of access needs: the same tiles, wrapping in threes */
+.needs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.needs .tile {
+  margin: 0;
+}
+.band footer {
+  padding: 16px 0 8px;
+}
+
+/* Draft notice */
+.draft {
+  border-left: 6px solid #1C2736;
+  padding: 8px 0 8px 16px;
+  font-size: 1.25rem;
+}
+
+/* 1.4.10 Reflow: let long headings wrap on small screens */
+h1 {
+  overflow-wrap: break-word;
+}
+@media screen and (max-width: 736px) {
+  h1 {
+    width: auto;
+    font-size: 2.25rem;
+  }
+  .needs .tile {
+    width: 100%;
+  }
+}
+
+/* Colours control */
+.colours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.colours[hidden] {
+  display: none;
+}
+.colours button {
+  font: inherit;
+  font-size: 1rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 12px;
+  border: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.colours button[aria-pressed="true"] {
+  background: #1C2736;
+  color: #F8FAFC;
+  border-color: #1C2736;
+}
+
+/* Dark colours, chosen by the user */
+[data-colours="dark"] body {
+  background: #1C2736;
+  color: #F8FAFC;
+  border-top-color: #ADBBCD;
+}
+[data-colours="dark"] .heading-secondary,
+[data-colours="dark"] .dont,
+[data-colours="dark"] .heading-meta.dont,
+[data-colours="dark"] a,
+[data-colours="dark"] .site-header a {
+  color: #ADBBCD;
+}
+[data-colours="dark"] .quote,
+[data-colours="dark"] .band {
+  background: #0F1620;
+}
+[data-colours="dark"] .tile {
+  background: #1C2736;
+  border-bottom-color: #ADBBCD;
+}
+[data-colours="dark"] .tile a {
+  color: #F8FAFC;
+}
+[data-colours="dark"] .tile:hover,
+[data-colours="dark"] .tile:focus-within {
+  background: #F8FAFC;
+}
+[data-colours="dark"] .tile:hover a,
+[data-colours="dark"] .tile:focus-within a,
+[data-colours="dark"] .tile:hover a span,
+[data-colours="dark"] .tile:focus-within a span {
+  color: #1C2736;
+}
+[data-colours="dark"] .draft,
+[data-colours="dark"] .pairs > li {
+  border-color: #ADBBCD;
+}
+[data-colours="dark"] a:focus-visible,
+[data-colours="dark"] button:focus-visible,
+[data-colours="dark"] h2:focus-visible {
+  outline-color: #F8FAFC;
+}
+[data-colours="dark"] .tile a:focus-visible {
+  outline-color: #F8FAFC;
+}
+[data-colours="dark"] .colours button[aria-pressed="true"] {
+  background: #F8FAFC;
+  color: #1C2736;
+  border-color: #F8FAFC;
+}
+[data-colours="dark"] footer a {
+  background: #1C2736;
+  color: #F8FAFC;
+}
+
+/* High contrast: black on white, chosen by the user or set in the device */
+[data-colours="high"] body,
+[data-colours="high"] .quote,
+[data-colours="high"] .band,
+[data-colours="high"] .tile {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #000000;
+}
+[data-colours="high"] .quote,
+[data-colours="high"] .band {
+  border-top: 2px solid #000000;
+}
+[data-colours="high"] .heading-secondary,
+[data-colours="high"] .dont,
+[data-colours="high"] .heading-meta,
+[data-colours="high"] .band h2,
+[data-colours="high"] a,
+[data-colours="high"] .tile a,
+[data-colours="high"] footer,
+[data-colours="high"] footer a {
+  color: #000000;
+  background: transparent;
+}
+[data-colours="high"] .tile {
+  border: 2px solid #000000;
+}
+[data-colours="high"] .tile:hover,
+[data-colours="high"] .tile:focus-within {
+  background: #000000;
+}
+[data-colours="high"] .tile:hover a,
+[data-colours="high"] .tile:focus-within a,
+[data-colours="high"] .tile:hover a span,
+[data-colours="high"] .tile:focus-within a span {
+  color: #FFFFFF;
+}
+[data-colours="high"] a:focus-visible,
+[data-colours="high"] button:focus-visible,
+[data-colours="high"] h2:focus-visible,
+[data-colours="high"] .band a:focus-visible,
+[data-colours="high"] .tile a:focus-visible {
+  outline: 3px solid #000000;
+  outline-offset: 4px;
+}
+[data-colours="high"] .colours button[aria-pressed="true"] {
+  background: #000000;
+  color: #FFFFFF;
+}
+[data-colours="high"] .pairs > li,
+[data-colours="high"] .draft {
+  border-color: #000000;
+}
+
+/* Windows high contrast and other forced colours */
+@media (forced-colors: active) {
+  .tile,
+  .heading-meta,
+  .colours button {
+    border: 2px solid CanvasText;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+/* No motion is used. If any is added later, respect this setting. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* 1.4.1 Use of colour: links in the bands are underlined, not only highlighted */
+footer a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.site-header {
+  /* header is a landmark; keep the original look */
+  margin-top: 0;
+}
+
+/* Tiles keep dark text on their light background inside the band */
+.needs .tile {
+  color: #1C2736;
+}
+[data-colours="dark"] .needs .tile {
+  color: #F8FAFC;
+}
+[data-colours="high"] .needs .tile {
+  color: #000000;
+}
+
+/* 2.4.8 Location: show which page you are on in the list of access needs */
+.band h2 {
+  margin-bottom: 16px;
+}
+/* Current page: one thicker bottom border on the tile itself, in the colour of the
+   tile's own border, instead of a second line drawn inside the link */
+.tile:has(> a[aria-current="page"]) {
+  border-bottom-width: 8px;
+}
+.tile a[aria-current="page"] {
+  padding-bottom: 10px;
+}
+.current {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+/* Source and date line under each page heading */
+.source {
+  font-size: 1rem;
+  color: #384E6B;
+  margin-top: -2rem;
+}
+[data-colours="dark"] .source {
+  color: #ADBBCD;
+}
+[data-colours="high"] .source {
+  color: #000000;
+}
+
+/* A tighter header on phones: the colours switch fits on one row */
+@media screen and (max-width: 600px) {
+  .site-header {
+    gap: 0 20px;
+  }
+  .colours {
+    margin-left: 0;
+    flex-basis: 100%;
+    gap: 6px;
+  }
+  .colours button {
+    padding: 8px 8px;
+  }
+}
+main .container > p.source {
+  font-size: 1rem;
+}
+@media screen and (max-width: 600px) {
+  #colours-label {
+    flex-basis: 100%;
+  }
+}
+
+/* Layout B: one column, full-sentence dos and don'ts, tick and cross marks */
+.pairs-b {
+  max-width: 40em;
+}
+.pairs-b > li.pair {
+  border-top: 1px solid #ADBBCD;
+  padding: 20px 0 12px;
+}
+.pairs-b > li.pair:first-child {
+  border-top: 0;
+  padding-top: 8px;
+}
+.pairs-b h3 {
+  font-size: 1.5rem;
+  margin: 0 0 8px;
+}
+.say-do,
+.say-dont {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin: 8px 0;
+}
+.say-do {
+  color: #1C2736;
+}
+.say-dont {
+  color: #384E6B;
+}
+.mark {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  margin-top: 4px;
+}
+.helps {
+  font-size: 1rem;
+  margin: 8px 0 0 42px;
+}
+main .needs .tile {
+  border: 2px solid #384E6B;
+  border-bottom-width: 4px;
+}
+.intro .needs {
+  margin: 16px 0 32px;
+}
+[data-colours="dark"] .say-do { color: #F8FAFC; }
+[data-colours="dark"] .say-dont { color: #ADBBCD; }
+[data-colours="dark"] main .needs .tile { border-color: #ADBBCD; }
+[data-colours="high"] .say-do,
+[data-colours="high"] .say-dont { color: #000000; }
+[data-colours="high"] main .needs .tile { border-color: #000000; }
+
+/* Illustrations: always on a white frame so they read the same in every colour setting */
+.illus {
+  display: inline-block;
+  background: #FFFFFF;
+  border: 2px solid #ADBBCD;
+  padding: 12px 16px;
+  margin: 8px 0 24px;
+}
+.illus svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+[data-colours="high"] .illus {
+  border-color: #000000;
+}
+
+/* Words we use */
+.words {
+  max-width: 40em;
+  margin: 0 0 2rem;
+}
+.words dt {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+}
+.words dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.25rem;
+}
+
+/* Illustrations follow the colour setting (low vision: let people change the colours).
+   Drawings use these custom properties, so no bright white box appears in dark mode. */
+.illus {
+  --ground: #F8FAFC;
+  --paper: #FFFFFF;
+  --ink: #1C2736;
+  --accent: #4C6A92;
+  --on-accent: #FFFFFF;
+  --soft: #ADBBCD;
+  background: var(--ground);
+}
+[data-colours="dark"] .illus {
+  --ground: #1C2736;
+  --paper: #1C2736;
+  --ink: #F8FAFC;
+  --accent: #ADBBCD;
+  --on-accent: #1C2736;
+  --soft: #384E6B;
+  border-color: #ADBBCD;
+}
+[data-colours="high"] .illus {
+  --ground: #FFFFFF;
+  --paper: #FFFFFF;
+  --ink: #000000;
+  --accent: #000000;
+  --on-accent: #FFFFFF;
+  --soft: #FFFFFF;
+}
+@media (forced-colors: active) {
+  .illus {
+    --ground: Canvas;
+    --paper: Canvas;
+    --ink: CanvasText;
+    --accent: CanvasText;
+    --on-accent: Canvas;
+    --soft: Canvas;
+  }
+}
+
+/* Pictures switch: some people find pictures distracting (low literacy page).
+   Every picture repeats a "do" written on the page, so hiding them loses nothing. */
+[data-pictures="hide"] .illus {
+  display: none;
+}
+
+/* Settings: colours and pictures follow one pattern, label then buttons,
+   with the labels lined up and clear space between the two groups. */
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-left: auto;
+}
+.settings .colours {
+  margin-left: 0;
+}
+#colours-label,
+#pictures-label {
+  min-width: 5.5em;
+}
+@media screen and (max-width: 600px) {
+  .settings {
+    margin-left: 0;
+    flex-basis: 100%;
+    gap: 16px;
+    margin-top: 8px;
+  }
+  #colours-label,
+  #pictures-label {
+    flex-basis: 100%;
+  }
+}
+/* Line the header links up with the first row of settings */
+.site-header {
+  align-items: flex-start;
+}
+.site-header > a {
+  padding: 10px 0;
+}
+
+/* WCAG 1.4.8 Visual presentation (AAA): lines no longer than 80 characters,
+   and clear space between paragraphs */
+main p,
+main li,
+main dd,
+.site-footer p,
+footer p {
+  max-width: 60ch;
+}
+main p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+/* WCAG 2.5.5 Target size (AAA): links that stand on their own line
+   get a 44 pixel tall target. Links inside sentences are exempt. */
+.more a,
+.quote a {
+  display: inline-block;
+  padding: 10px 0;
+}
+.more li {
+  margin-bottom: 4px;
+}
+.quote a { min-width: 44px; }

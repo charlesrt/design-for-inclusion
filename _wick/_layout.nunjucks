@@ -1,13 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 {% include "_includes/head.nunjucks" %}
 
 <body>
 
+  <header class="container site-header">
+    <a href="./">Design for inclusion</a>
+    <a href="#access-needs">Go to all access needs</a>
+    <div class="settings">
+      <div class="colours" id="colours" hidden></div>
+      <div class="colours pictures" id="pictures" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
   {% block content %}{% endblock %}
+  </main>
 
   {% include "_includes/nav.nunjucks" %}
 
+  <script src="colours.js"></script>
 </body>
 </html>

@@ -1,51 +1,18 @@
-<nav class="full-width">
+<div class="full-width band">
   <div class="container">
-    <ul>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="autistic-spectrum">
-            <span class="heading-secondary">Design for users on the </span>
-              Autistic spectrum
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="screen-readers">
-            <span class="heading-secondary">Design for users of </span>
-              Screen readers
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="low-vision">
-            <span class="heading-secondary">Design for users with </span>
-              Low vision
-          </a>
-        </li>
-      </div>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="physical-or-motor-disabilities">
-            <span class="heading-secondary">Design for users with </span>
-              Physical or motor disabilities
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="d-deaf-or-hard-of-hearing">
-            <span class="heading-secondary">Design for users who are </span>
-              D/deaf or hard of hearing
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="dyslexia">
-            <span class="heading-secondary">Design for users with </span>
-              Dyslexia
-          </a>
-        </li>
-      </div>
-    </ul>
+    {% if not home %}
+    <nav aria-labelledby="access-needs">
+      <h2 id="access-needs" tabindex="-1">All access needs</h2>
+      {% include "_includes/needs.nunjucks" %}
+    </nav>
+    {% endif %}
     <footer>
       <p>
-      Thanks to <a href="https://twitter.com/krwpn?lang=en">@krwpn</a> &mdash; the creator of the <a href="https://github.com/UKHomeOffice/posters">original access needs posters</a>.
+        Design for inclusion by Charles RT. First made in 2017, updated in 2026. Most of the dos and don'ts are adapted from the <a href="https://github.com/UKHomeOffice/posters">Home Office access needs posters</a> by Karwai Pun. You can share and adapt it under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence</a>.
+      </p>
+      <p>
+        <a href="words">Words we use</a>. <a href="accessibility">Accessibility statement</a>. <a href="https://github.com/charlesrt/design-for-inclusion/issues">Suggest a change or report a problem on GitHub</a>.
       </p>
     </footer>
   </div>
-</nav>
+</div>

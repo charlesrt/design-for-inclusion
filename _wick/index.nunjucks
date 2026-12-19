@@ -1,9 +1,29 @@
 {% extends "_layout.nunjucks" %}
+{% set home = true %}
 
 {% block content %}
 
-<div class="container">
+<div class="container intro">
   <h1><span class="heading-secondary">Dos and don'ts on </span>Designing for inclusion</h1>
+
+  <p>
+    Things to do, and things to avoid, when you design for people with different access needs.
+  </p>
+
+  <h2 id="access-needs" tabindex="-1">Choose an access need</h2>
+
+  {% include "_includes/needs.nunjucks" %}
+
+  <p>
+    This site tries to follow its own advice. It aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AAA, the highest level, but has not been fully tested yet. The pages for low literacy, limited English, acting for someone else and everyone are new drafts.
+  </p>
+
+  <h2>Other dos and don'ts</h2>
+
+  <ul class="more">
+    <li><a href="https://ukhomeoffice.github.io/accessibility-posters/">The Home Office web version of the posters</a>, which explains why each point matters</li>
+    <li><a href="https://accessibility-manual.dwp.gov.uk/tools-and-resources/accessibility-posters">Designing for people with dyscalculia or low numeracy</a>, by Jane McFadyen, Laura Parker and Rachel Malic at the Department for Work and Pensions (DWP) and HM Revenue and Customs (HMRC)</li>
+  </ul>
 </div>
 
 {% endblock %}

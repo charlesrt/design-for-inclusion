@@ -1,0 +1,65 @@
+{% extends "_layout.nunjucks" %}
+{% set current = 'limited-english' %}
+
+{% block title %}Limited English: Design for inclusion{% endblock %}
+
+{% block content %}
+
+<div class="container">
+  <h1>
+    <span class="heading-secondary">
+      Design for users with </span>
+      Limited English
+  </h1>
+
+  <p class="source">Based on the guidance listed at the end of this page. Last updated 19 December 2026.</p>
+
+  <p class="draft"><strong>Draft.</strong> These dos and don'ts are new and have not been tested with users yet.</p>
+  <div class="illus"><svg role="img" aria-labelledby="ill-limited-english" viewBox="0 0 160 120" width="240" height="180" focusable="false"><title id="ill-limited-english">Two speech bubbles, one with a Latin letter A and one with a Chinese character, joined by an arrow to show translation.</title><path d="M12 16 h52 a6 6 0 0 1 6 6 v36 a6 6 0 0 1 -6 6 h-30 l-12 12 v-12 h-10 a6 6 0 0 1 -6 -6 v-36 a6 6 0 0 1 6 -6z" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><text x="38" y="53" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" style="fill: var(--ink)">A</text><path d="M96 42 h52 a6 6 0 0 1 6 6 v36 a6 6 0 0 1 -6 6 h-10 v12 l-12 -12 h-30 a6 6 0 0 1 -6 -6 v-36 a6 6 0 0 1 6 -6z" style="fill: var(--accent); stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><text x="122" y="78" text-anchor="middle" font-family="'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" style="fill: var(--on-accent)">文</text><path d="M74 28 q22 -4 26 12 m-7 -5 l7 6 l5 -8" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/></svg></div>
+</div>
+<div class="full-width quote">
+  <div class="container">
+
+    <blockquote cite="https://hodigital.blog.gov.uk/2024/09/17/designing-content-for-people-with-limited-english/">
+      Reading and understanding information is much slower if you have limited English.
+      <footer>&mdash; <a href="https://hodigital.blog.gov.uk/2024/09/17/designing-content-for-people-with-limited-english/">Sarah Lombardi and Steven Shukor, Home Office Digital</a></footer>
+    </blockquote>
+
+  </div>
+</div>
+<div class="container">
+
+  <h2>Dos and don'ts</h2>
+
+  <ul class="pairs pairs-b">
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use words that mean exactly what they say</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use idioms such as "red tape" or "touch base"</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use single words such as "complete" or "cancel"</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use phrasal verbs such as "fill in" or "call off"</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> write acronyms in full the first time you use them on each page</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> assume users know what an acronym means</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> check how your words translate, using an online translation tool</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> put personal or sensitive information into translation tools</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> write words in full, for example "we will" instead of "we'll"</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use contractions such as "we'll" or "you've"</span></p>
+    </li>
+  </ul>
+
+  <h2>Based on</h2>
+
+  <ul class="more">
+    <li><a href="https://design.homeoffice.gov.uk/design-and-content/content/designing-for-limited-english">Designing for people with limited English</a>, Home Office design manual</li>
+  </ul>
+
+</div>
+
+{% endblock %}
