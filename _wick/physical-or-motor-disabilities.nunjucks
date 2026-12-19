@@ -1,4 +1,7 @@
 {% extends "_layout.nunjucks" %}
+{% set current = 'physical-or-motor-disabilities' %}
+
+{% block title %}Physical or motor disabilities: Design for inclusion{% endblock %}
 
 {% block content %}
 
@@ -8,127 +11,55 @@
       Design for users with </span>
       Physical or motor disabilities
   </h1>
+
+  <p class="source">Adapted from the Home Office poster by Karwai Pun. Last updated 19 December 2026.</p>
+  <div class="illus"><svg role="img" aria-labelledby="ill-physical-or-motor-disabilities" viewBox="0 0 160 120" width="240" height="180" focusable="false"><title id="ill-physical-or-motor-disabilities">A large button with a wide outline around it, showing a big space to click or tap, above a keyboard.</title><rect x="28" y="8" width="104" height="50" rx="8" style="fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><rect x="38" y="17" width="84" height="32" rx="4" style="fill: var(--accent)"/><path d="M71 33 h18 m-7 -7 l7 7 l-7 7" style="fill: none; stroke: var(--on-accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><rect x="20" y="70" width="120" height="42" rx="6" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><rect x="29" y="78" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="50" y="78" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="71" y="78" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="92" y="78" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="113" y="78" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="29" y="90" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="50" y="90" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="71" y="90" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="92" y="90" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="113" y="90" width="15" height="8" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="50" y="102" width="60" height="5" rx="2" style="fill: var(--ink)"/></svg></div>
 </div>
 <div class="full-width quote">
   <div class="container">
+
+    <blockquote cite="https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2024-to-2025/family-resources-survey-financial-year-2024-to-2025">
+      The most common impairment type reported among disabled pensioners was a mobility impairment, with 68% reporting this.
+      <footer>&mdash; <a href="https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2024-to-2025/family-resources-survey-financial-year-2024-to-2025">Family Resources Survey 2024 to 2025, Department for Work and Pensions</a></footer>
+    </blockquote>
 
   </div>
 </div>
 <div class="container">
 
-  <div class="card-row">
-    <div class="card">
+  <h2>Dos and don'ts</h2>
 
-      <h2 class="heading-meta">Do</h2>
+  <ul class="pairs pairs-b">
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> make large clickable actions</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> demand precision</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> give form fields space</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> bunch interactions together</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> design for keyboard or speech only use</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make dynamic content that requires a lot of mouse movement</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> design with mobile and touch screen in mind</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> have short time out windows</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> provide shortcuts</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> tire users with lots of typing and scrolling</span></p>
+    </li>
+  </ul>
 
-      <p>
-        Make large clickable actions
-      </p>
+  <h2>More about these</h2>
 
-    </div>
-    <div class="card">
+  <ul class="more">
+    <li><a href="https://ukhomeoffice.github.io/accessibility-posters/physical">Why each of these matters, on the Home Office page for physical or motor disabilities</a></li>
+    <li><a href="https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf">Download all the Home Office posters as a PDF</a> (in English)</li>
+    <li><a href="https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts">Get the posters in more than 20 languages</a></li>
+  </ul>
 
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Demand precision
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Give form fields space
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Bunch interactions together
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Design for keyboard or speech only use
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Make dynamic content that requires a lot of mouse movement
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Design with mobile and touch screen in mind
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Have short time out windows
-      </p>
-
-      </div>
-    </div>
-
-    <hr />
-
-    <div class="card-row">
-      <div class="card">
-
-        <h2 class="heading-meta">Do</h2>
-
-        <p>
-          Provide shortcuts
-        </p>
-
-      </div>
-      <div class="card">
-
-        <h2 class="heading-meta dont">Don't</h2>
-
-        <p class="dont">
-          Tire users with lots of typing and scrolling
-        </p>
-
-      </div>
-    </div>
-
-  </div>
+</div>
 
 {% endblock %}

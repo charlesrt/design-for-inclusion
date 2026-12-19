@@ -1,0 +1,106 @@
+{% extends "_layout.nunjucks" %}
+{% set current = 'everyone' %}
+
+{% block title %}Dos for everyone: Design for inclusion{% endblock %}
+
+{% block content %}
+
+<div class="container">
+  <h1>
+    <span class="heading-secondary">
+      Dos for </span>
+      Everyone
+  </h1>
+
+  <p class="source">Based on the other pages on this site. Last updated 19 December 2026.</p>
+
+  <div class="illus"><svg role="img" aria-labelledby="ill-everyone" viewBox="0 0 160 120" width="240" height="180" focusable="false"><title id="ill-everyone">A web page laid out in one column: a heading, a short paragraph, a list with bullets, and one button at the bottom.</title><rect x="40" y="6" width="80" height="108" rx="5" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><path d="M50 20 H98" style="fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round"/><path d="M50 34 H108" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><path d="M50 44 H100" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><circle cx="54" cy="60" r="2.6" style="fill: var(--ink)"/><path d="M62 60 H104" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><circle cx="54" cy="71" r="2.6" style="fill: var(--ink)"/><path d="M62 71 H96" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><circle cx="54" cy="82" r="2.6" style="fill: var(--ink)"/><path d="M62 82 H100" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><rect x="50" y="92" width="40" height="14" rx="3" style="fill: var(--accent)"/><path d="M60 99 H80" style="fill: none; stroke: var(--on-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/></svg></div>
+
+  <p class="draft"><strong>Draft.</strong> Many people have more than one access need. This page puts together the advice that appears on more than one page, and shows which access needs each point helps.</p>
+
+  <h2>Dos and don'ts</h2>
+
+  <ul class="pairs pairs-b">
+    <li class="pair">
+      <h3>Write so everyone can understand</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use common words, short sentences and the active voice. Explain any word or acronym people might not know.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use jargon, idioms, figures of speech or long blocks of text.</span></p>
+      <p class="helps">Most useful for <a href="autistic-spectrum">autistic spectrum</a>, <a href="d-deaf-or-hard-of-hearing">D/deaf or hard of hearing</a>, <a href="dyslexia">dyslexia</a>, <a href="low-literacy">low literacy</a> and <a href="limited-english">limited English</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Break content up</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use headings, short paragraphs and bullets. Use images and diagrams to support the words.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make people read a wall of text, or put too much in one place.</span></p>
+      <p class="helps">Most useful for <a href="autistic-spectrum">autistic spectrum</a>, <a href="d-deaf-or-hard-of-hearing">D/deaf or hard of hearing</a>, <a href="dyslexia">dyslexia</a> and <a href="low-literacy">low literacy</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Keep layouts simple, linear and consistent</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> put things in a logical order, in one column, in the same place on every page. Keep actions and messages next to what they are about.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> spread content all over a page, or make complex layouts and menus.</span></p>
+      <p class="helps">Most useful for <a href="autistic-spectrum">autistic spectrum</a>, <a href="screen-readers">screen readers</a>, <a href="low-vision">low vision</a>, <a href="d-deaf-or-hard-of-hearing">D/deaf or hard of hearing</a> and <a href="dyslexia">dyslexia</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Say where links and buttons go</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> write links, buttons and headings that make sense on their own, for example Attach files or Contact us.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> write vague links or buttons such as Click here.</span></p>
+      <p class="helps">Most useful for <a href="autistic-spectrum">autistic spectrum</a> and <a href="screen-readers">screen readers</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Build with real web pages</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> publish information as structured HTML, with proper headings and lists.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> bury information in downloads, or use text size and position to show structure.</span></p>
+      <p class="helps">Most useful for <a href="screen-readers">screen readers</a> and <a href="low-vision">low vision</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Work with any way of using a device</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> make everything work with a keyboard, speech, touch or a mouse. Make things to press large and well spaced.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> demand precision, or force people to use a mouse.</span></p>
+      <p class="helps">Most useful for <a href="screen-readers">screen readers</a> and <a href="physical-or-motor-disabilities">physical or motor disabilities</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Let people choose their colours</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use enough contrast, never rely on colour alone, and let people change the colours.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use low contrast, or colours that are very bright and harsh.</span></p>
+      <p class="helps">Most useful for <a href="autistic-spectrum">autistic spectrum</a>, <a href="low-vision">low vision</a> and <a href="dyslexia">dyslexia</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Offer more than one format</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> describe images, add subtitles and transcripts, and offer other formats such as audio.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> put information only in an image, a video or audio.</span></p>
+      <p class="helps">Most useful for <a href="screen-readers">screen readers</a>, <a href="d-deaf-or-hard-of-hearing">D/deaf or hard of hearing</a> and <a href="dyslexia">dyslexia</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Give people time and support</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> give people enough time, and offer help in more than one way.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> set short time limits, or make the telephone the only way to get help.</span></p>
+      <p class="helps">Most useful for <a href="physical-or-motor-disabilities">physical or motor disabilities</a>, <a href="d-deaf-or-hard-of-hearing">D/deaf or hard of hearing</a> and <a href="anxiety">anxiety</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Make the action clear</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> say clearly what the person needs to do and by when.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> hide the action in the middle of a long message.</span></p>
+      <p class="helps">Most useful for <a href="anxiety">anxiety</a> and <a href="low-literacy">low literacy</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Tell people where they are and what happens next</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> explain what will happen next, remind people of what they said, and let them check their answers.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make people remember things from earlier pages, or leave them unsure of the consequences.</span></p>
+      <p class="helps">Most useful for <a href="dyslexia">dyslexia</a> and <a href="anxiety">anxiety</a>.</p>
+    </li>
+    <li class="pair">
+      <h3>Test with the people you are designing for</h3>
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> test your designs and content with people who have access needs.</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> rely on automated checks or readability scores alone.</span></p>
+      <p class="helps">Most useful for <a href="low-literacy">low literacy</a> and <a href="limited-english">limited English</a>.</p>
+    </li>
+  </ul>
+
+  <h2>When needs pull in different directions</h2>
+
+  <p>
+    The page for low vision asks for strong contrast. The page for the autistic spectrum warns against bright, contrasting colours. Both are right for different people. Meet the minimum contrast, then let each person choose the colours that work for them, as this site does.
+  </p>
+
+</div>
+
+{% endblock %}

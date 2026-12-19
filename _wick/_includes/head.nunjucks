@@ -1,8 +1,9 @@
 <head>
   <meta charset="utf-8">
-  <title>Design for inclusion</title>
-  <meta name="description" content="A side-project for not only general guidelines and best practices, but also to try and design the most inclusive website.">
+  <title>{% block title %}Design for inclusion{% endblock %}</title>
+  <meta name="description" content="Dos and don'ts for designing for people with different access needs, in a website that tries to follow its own advice.">
   <meta name="author" content="Charles RT">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="access.css">
 </head>

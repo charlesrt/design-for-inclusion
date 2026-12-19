@@ -1,82 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
   <meta charset="utf-8">
   <title>Design for inclusion</title>
-  <meta name="description" content="A side-project for not only general guidelines and best practices, but also to try and design the most inclusive website.">
+  <meta name="description" content="Dos and don'ts for designing for people with different access needs, in a website that tries to follow its own advice.">
   <meta name="author" content="Charles RT">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="access.css">
 </head>
 
 
 <body>
 
+  <header class="container site-header">
+    <a href="./">Design for inclusion</a>
+    <a href="#access-needs">Go to all access needs</a>
+    <div class="settings">
+      <div class="colours" id="colours" hidden></div>
+      <div class="colours pictures" id="pictures" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
   
 
 <div class="container">
   <h1>
     <span class="heading-secondary">
       404 </span>
-      Whoops. Looks like what you're looking for can't be found.
+      Page not found
   </h1>
+
+  <p>
+    Check the web address is correct, or choose an access need from the list below.
+  </p>
 </div>
 
 
+  </main>
 
-  <nav class="full-width">
+  <div class="full-width band">
   <div class="container">
-    <ul>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="autistic-spectrum">
-            <span class="heading-secondary">Design for users on the </span>
-              Autistic spectrum
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="screen-readers">
-            <span class="heading-secondary">Design for users of </span>
-              Screen readers
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="low-vision">
-            <span class="heading-secondary">Design for users with </span>
-              Low vision
-          </a>
-        </li>
-      </div>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="physical-or-motor-disabilities">
-            <span class="heading-secondary">Design for users with </span>
-              Physical or motor disabilities
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="d-deaf-or-hard-of-hearing">
-            <span class="heading-secondary">Design for users who are </span>
-              D/deaf or hard of hearing
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="dyslexia">
-            <span class="heading-secondary">Design for users with </span>
-              Dyslexia
-          </a>
-        </li>
-      </div>
-    </ul>
+    
+    <nav aria-labelledby="access-needs">
+      <h2 id="access-needs" tabindex="-1">All access needs</h2>
+      <ul class="needs">
+      <li class="card tile">
+        <a href="everyone">
+          <span class="heading-secondary">Dos for </span>
+            Everyone
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="autistic-spectrum">
+          <span class="heading-secondary">Design for users on the </span>
+            Autistic spectrum
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="screen-readers">
+          <span class="heading-secondary">Design for users of </span>
+            Screen readers
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-vision">
+          <span class="heading-secondary">Design for users with </span>
+            Low vision
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="physical-or-motor-disabilities">
+          <span class="heading-secondary">Design for users with </span>
+            Physical or motor disabilities
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="d-deaf-or-hard-of-hearing">
+          <span class="heading-secondary">Design for users who are </span>
+            D/deaf or hard of hearing
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="dyslexia">
+          <span class="heading-secondary">Design for users with </span>
+            Dyslexia
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="anxiety">
+          <span class="heading-secondary">Design for users with </span>
+            Anxiety
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-literacy">
+          <span class="heading-secondary">Design for users with </span>
+            Low literacy
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="limited-english">
+          <span class="heading-secondary">Design for users with </span>
+            Limited English
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="acting-for-someone">
+          <span class="heading-secondary">Design for users who are </span>
+            Acting for someone else
+        </a>
+      </li>
+</ul>
+
+    </nav>
+    
     <footer>
       <p>
-      Thanks to <a href="https://twitter.com/krwpn?lang=en">@krwpn</a> &mdash; the creator of the <a href="https://github.com/UKHomeOffice/posters">original access needs posters</a>.
+        Design for inclusion by Charles RT. First made in 2017, updated in 2026. Most of the dos and don'ts are adapted from the <a href="https://github.com/UKHomeOffice/posters">Home Office access needs posters</a> by Karwai Pun. You can share and adapt it under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence</a>.
+      </p>
+      <p>
+        <a href="words">Words we use</a>. <a href="accessibility">Accessibility statement</a>. <a href="https://github.com/charlesrt/design-for-inclusion/issues">Suggest a change or report a problem on GitHub</a>.
       </p>
     </footer>
   </div>
-</nav>
+</div>
 
 
+  <script src="colours.js"></script>
 </body>
 </html>

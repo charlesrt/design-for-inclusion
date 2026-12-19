@@ -1,0 +1,56 @@
+{% extends "_layout.nunjucks" %}
+{% set current = 'words' %}
+
+{% block title %}Words we use: Design for inclusion{% endblock %}
+
+{% block content %}
+
+<div class="container">
+  <h1>
+    <span class="heading-secondary">
+      Explaining the </span>
+      Words we use
+  </h1>
+
+  <p class="source">Last updated 19 December 2026.</p>
+
+  <dl class="words">
+    <dt id="aa">AA</dt>
+    <dd>The middle of the three levels in WCAG. It is the level the law asks most UK public sector websites to meet.</dd>
+    <dt id="aaa">AAA</dt>
+    <dd>The highest of the three levels in WCAG. Level A is the lowest and AA is the level the law asks most UK public sector websites to meet.</dd>
+    <dt id="access-need">Access need</dt>
+    <dd>Something a person needs to be able to use a service, for example large text, subtitles or more time.</dd>
+    <dt id="acronym">Acronym</dt>
+    <dd>A word made from the first letters of other words, for example PDF.</dd>
+    <dt id="cc-by-nc-sa-40">CC BY-NC-SA 4.0</dt>
+    <dd>Short for the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence. You can share and change the content, but you must credit the authors, must not make money from it, and must share your version under the same licence.</dd>
+    <dt id="contraction">Contraction</dt>
+    <dd>A shorter form of two words, for example "don't" for "do not".</dd>
+    <dt id="ddeaf">D/deaf</dt>
+    <dd>Deaf with a capital D usually means people who use sign language and see themselves as part of the Deaf community. Deaf with a small d usually means people who have hearing loss.</dd>
+    <dt id="easy-read">Easy read</dt>
+    <dd>A way of writing that uses short sentences, simple words and a picture next to each point.</dd>
+    <dt id="govuk">GOV.UK</dt>
+    <dd>The website for the UK government.</dd>
+    <dt id="html">HTML</dt>
+    <dd>Short for hypertext markup language. It is the code that web pages are written in. HTML5 is the current version.</dd>
+    <dt id="nhs">NHS</dt>
+    <dd>Short for National Health Service, the public health service in the UK.</dd>
+    <dt id="phrasal-verb">Phrasal verb</dt>
+    <dd>A verb made of two or more words, for example "fill in" or "call off".</dd>
+    <dt id="pdf">PDF</dt>
+    <dd>Short for portable document format. A file that looks the same on every device, often used for printing. PDFs are harder to use with a screen reader than web pages.</dd>
+    <dt id="rnib">RNIB</dt>
+    <dd>Short for Royal National Institute of Blind People, a UK charity for people with sight loss.</dd>
+    <dt id="screen-reader">Screen reader</dt>
+    <dd>Software that reads out what is on a screen, or shows it on a braille display.</dd>
+    <dt id="uk">UK</dt>
+    <dd>Short for United Kingdom.</dd>
+    <dt id="wcag">WCAG</dt>
+    <dd>Short for Web Content Accessibility Guidelines. The international standard for making websites accessible.</dd>
+  </dl>
+
+</div>
+
+{% endblock %}

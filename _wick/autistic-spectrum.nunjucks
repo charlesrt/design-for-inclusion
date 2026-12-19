@@ -1,4 +1,7 @@
 {% extends "_layout.nunjucks" %}
+{% set current = 'autistic-spectrum' %}
+
+{% block title %}Autistic spectrum: Design for inclusion{% endblock %}
 
 {% block content %}
 
@@ -8,132 +11,55 @@
       Design for users on the </span>
       Autistic spectrum
   </h1>
+
+  <p class="source">Adapted from the Home Office poster by Karwai Pun. Last updated 19 December 2026.</p>
+  <div class="illus"><svg role="img" aria-labelledby="ill-autistic-spectrum" viewBox="0 0 160 120" width="240" height="180" focusable="false"><title id="ill-autistic-spectrum">A calm web page with a plain header and three rows that all look the same, evenly spaced.</title><rect x="30" y="8" width="100" height="104" rx="5" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><path d="M30 26 V13 a5 5 0 0 1 5 -5 h90 a5 5 0 0 1 5 5 V26z" style="fill: var(--accent); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><rect x="42" y="38" width="14" height="14" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M64 45 H116" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><rect x="42" y="62" width="14" height="14" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M64 69 H116" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/><rect x="42" y="86" width="14" height="14" rx="2" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M64 93 H116" style="fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round"/></svg></div>
 </div>
 <div class="full-width quote">
   <div class="container">
 
-    <blockquote cite="http://www.autism.org.uk/about/what-is/asd.aspx">
-      Autism is a lifelong developmental disability that affects how people perceive the world and interact with others. Autism is a spectrum condition. All autistic people share certain difficulties, but being autistic will affect them in different ways.
-      <footer>&mdash; <a href="http://www.autism.org.uk/about/what-is/asd.aspx">The National Autistic Society</a></footer>
+    <blockquote cite="https://www.autism.org.uk/advice-and-guidance/what-is-autism">
+      Autism influences how people experience and interact with the world. It is a lifelong neurodivergence and disability.
+      <footer>&mdash; <a href="https://www.autism.org.uk/advice-and-guidance/what-is-autism">The National Autistic Society</a></footer>
     </blockquote>
 
   </div>
 </div>
 <div class="container">
 
-  <div class="card-row">
-    <div class="card">
+  <h2>Dos and don'ts</h2>
 
-      <h2 class="heading-meta">Do</h2>
+  <ul class="pairs pairs-b">
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use simple colours</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use bright contrasting colours</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> write in plain language</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use figures of speech and idioms</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use simple sentences and bullets</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> create a wall of text</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> make buttons descriptive — for example, Attach files</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make buttons vague and unpredictable — for example, Click here</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> build simple and consistent layouts</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> build complex and cluttered layouts</span></p>
+    </li>
+  </ul>
 
-      <p>
-        Use simple colours
-      </p>
+  <h2>More about these</h2>
 
-    </div>
-    <div class="card">
+  <ul class="more">
+    <li><a href="https://ukhomeoffice.github.io/accessibility-posters/autism">Why each of these matters, on the Home Office page for autistic spectrum</a></li>
+    <li><a href="https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf">Download all the Home Office posters as a PDF</a> (in English)</li>
+    <li><a href="https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts">Get the posters in more than 20 languages</a></li>
+  </ul>
 
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Use bright contrasting colours
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Write in plain language
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Use figures of speech and idioms
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Use simple sentences and bullets
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Create a wall of text
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Make buttons descriptive &mdash; for example, Attach files
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Make buttons vague and unpredictable &mdash; for example, Click here
-      </p>
-
-      </div>
-    </div>
-
-    <hr />
-
-    <div class="card-row">
-      <div class="card">
-
-        <h2 class="heading-meta">Do</h2>
-
-        <p>
-          Build simple and consistent layouts
-        </p>
-
-      </div>
-      <div class="card">
-
-        <h2 class="heading-meta dont">Don't</h2>
-
-        <p class="dont">
-          Build complex and cluttered layouts
-        </p>
-
-      </div>
-    </div>
-
-  </div>
+</div>
 
 {% endblock %}

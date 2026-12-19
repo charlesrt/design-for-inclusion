@@ -1,0 +1,79 @@
+<ul class="needs">
+      <li class="card tile">
+        <a href="everyone"{% if current == 'everyone' %} aria-current="page"{% endif %}>{% if current == 'everyone' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Dos for </span>
+            Everyone
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="autistic-spectrum"{% if current == 'autistic-spectrum' %} aria-current="page"{% endif %}>{% if current == 'autistic-spectrum' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users on the </span>
+            Autistic spectrum
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="screen-readers"{% if current == 'screen-readers' %} aria-current="page"{% endif %}>{% if current == 'screen-readers' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users of </span>
+            Screen readers
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-vision"{% if current == 'low-vision' %} aria-current="page"{% endif %}>{% if current == 'low-vision' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Low vision
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="physical-or-motor-disabilities"{% if current == 'physical-or-motor-disabilities' %} aria-current="page"{% endif %}>{% if current == 'physical-or-motor-disabilities' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Physical or motor disabilities
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="d-deaf-or-hard-of-hearing"{% if current == 'd-deaf-or-hard-of-hearing' %} aria-current="page"{% endif %}>{% if current == 'd-deaf-or-hard-of-hearing' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users who are </span>
+            D/deaf or hard of hearing
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="dyslexia"{% if current == 'dyslexia' %} aria-current="page"{% endif %}>{% if current == 'dyslexia' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Dyslexia
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="anxiety"{% if current == 'anxiety' %} aria-current="page"{% endif %}>{% if current == 'anxiety' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Anxiety
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-literacy"{% if current == 'low-literacy' %} aria-current="page"{% endif %}>{% if current == 'low-literacy' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Low literacy
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="limited-english"{% if current == 'limited-english' %} aria-current="page"{% endif %}>{% if current == 'limited-english' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users with </span>
+            Limited English
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="acting-for-someone"{% if current == 'acting-for-someone' %} aria-current="page"{% endif %}>{% if current == 'acting-for-someone' %}
+          <span class="current">This page</span>{% endif %}
+          <span class="heading-secondary">Design for users who are </span>
+            Acting for someone else
+        </a>
+      </li>
+</ul>

@@ -1,18 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
   <meta charset="utf-8">
   <title>Design for inclusion</title>
-  <meta name="description" content="A side-project for not only general guidelines and best practices, but also to try and design the most inclusive website.">
+  <meta name="description" content="Dos and don'ts for designing for people with different access needs, in a website that tries to follow its own advice.">
   <meta name="author" content="Charles RT">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="access.css">
 </head>
 
 
 <body>
 
+  <header class="container site-header">
+    <a href="./">Design for inclusion</a>
+    <a href="#access-needs">Go to all access needs</a>
+    <div class="settings">
+      <div class="colours" id="colours" hidden></div>
+      <div class="colours pictures" id="pictures" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
   
 
 <div class="container">
@@ -21,188 +32,149 @@
       Design for users who are </span>
       D/deaf or hard of hearing
   </h1>
+
+  <p class="source">Adapted from the Home Office poster by Karwai Pun. Last updated 19 December 2026.</p>
+  <div class="illus"><svg role="img" aria-labelledby="ill-d-deaf-or-hard-of-hearing" viewBox="0 0 160 120" width="240" height="180" focusable="false"><title id="ill-d-deaf-or-hard-of-hearing">A video with subtitles along the bottom, next to a page of text, which is the transcript of the video.</title><rect x="8" y="18" width="92" height="70" rx="5" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><path d="M44 32 l20 12 l-20 12z" style="fill: var(--ink)"/><rect x="16" y="66" width="76" height="14" rx="2" style="fill: var(--accent)"/><path d="M24 73 H84" style="fill: none; stroke: var(--on-accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><rect x="110" y="12" width="42" height="96" rx="5" style="fill: var(--paper); stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 26 H144" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 38 H138" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 50 H144" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 62 H132" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 74 H142" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 86 H136" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/><path d="M118 98 H128" style="fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round"/></svg></div>
 </div>
 <div class="full-width quote">
   <div class="container">
 
-    <blockquote cite="https://www.signhealth.org.uk/about-deafness/deaf-or-deaf/">
-      It’s an important distinction, because Deaf people tend to communicate in sign language as their first language. For most Deaf people English is a second language, and understanding complicated messages in English can be a problem.
-      <footer>&mdash; <a href="https://www.signhealth.org.uk/about-deafness/deaf-or-deaf/">Sign Health</a></footer>
+    <blockquote cite="https://signhealth.org.uk/resources/learn-about-deafness/deaf-or-deaf/">
+      For many Deaf people, sign language is their first language and English is their second language.
+      <footer>&mdash; <a href="https://signhealth.org.uk/resources/learn-about-deafness/deaf-or-deaf/">SignHealth</a></footer>
     </blockquote>
 
   </div>
 </div>
 <div class="container">
 
-  <div class="card-row">
-    <div class="card">
+  <h2>Dos and don'ts</h2>
 
-      <h2 class="heading-meta">Do</h2>
+  <ul class="pairs pairs-b">
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> write in plain language</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> use complicated words or figures of speech</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use subtitles or provide transcripts for video</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> put content in audio or video only</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> use a linear, logical layout</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make complex layouts and menus</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> break up content with sub-headings, images and videos</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make users read long blocks of content</span></p>
+    </li>
+    <li class="pair">
+      <p class="say-do"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do</strong> let users ask for their preferred communication support when booking appointments</span></p>
+      <p class="say-dont"><svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="28" height="28"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></svg><span><strong>Do not</strong> make telephone the only means of contact for users</span></p>
+    </li>
+  </ul>
 
-      <p>
-        Write in plain language
-      </p>
+  <h2>More about these</h2>
 
-    </div>
-    <div class="card">
+  <ul class="more">
+    <li><a href="https://ukhomeoffice.github.io/accessibility-posters/deaf">Why each of these matters, on the Home Office page for D/deaf or hard of hearing</a></li>
+    <li><a href="https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf">Download all the Home Office posters as a PDF</a> (in English)</li>
+    <li><a href="https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts">Get the posters in more than 20 languages</a></li>
+  </ul>
 
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Use complicated words or figures of speech
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Use subtitles or provide transcripts for video
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Put content in audio or video only
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Use a linear, logical layout
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Make complex layouts and menus
-      </p>
-
-    </div>
-  </div>
-
-  <hr />
-
-  <div class="card-row">
-    <div class="card">
-
-      <h2 class="heading-meta">Do</h2>
-
-      <p>
-        Break up content with sub-headings, images and videos
-      </p>
-
-    </div>
-    <div class="card">
-
-      <h2 class="heading-meta dont">Don't</h2>
-
-      <p class="dont">
-        Make users read long blocks of content
-      </p>
-
-      </div>
-    </div>
-
-    <hr />
-
-    <div class="card-row">
-      <div class="card">
-
-        <h2 class="heading-meta">Do</h2>
-
-        <p>
-          Let users ask for their preferred communication support when booking appointments
-        </p>
-
-      </div>
-      <div class="card">
-
-        <h2 class="heading-meta dont">Don't</h2>
-
-        <p class="dont">
-          Don't make telephone the only means of contact for users
-        </p>
-
-      </div>
-    </div>
-
-  </div>
+</div>
 
 
+  </main>
 
-  <nav class="full-width">
+  <div class="full-width band">
   <div class="container">
-    <ul>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="autistic-spectrum">
-            <span class="heading-secondary">Design for users on the </span>
-              Autistic spectrum
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="screen-readers">
-            <span class="heading-secondary">Design for users of </span>
-              Screen readers
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="low-vision">
-            <span class="heading-secondary">Design for users with </span>
-              Low vision
-          </a>
-        </li>
-      </div>
-      <div class="card-row">
-        <li class="card tile">
-          <a href="physical-or-motor-disabilities">
-            <span class="heading-secondary">Design for users with </span>
-              Physical or motor disabilities
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="d-deaf-or-hard-of-hearing">
-            <span class="heading-secondary">Design for users who are </span>
-              D/deaf or hard of hearing
-          </a>
-        </li>
-        <li class="card tile">
-          <a href="dyslexia">
-            <span class="heading-secondary">Design for users with </span>
-              Dyslexia
-          </a>
-        </li>
-      </div>
-    </ul>
+    
+    <nav aria-labelledby="access-needs">
+      <h2 id="access-needs" tabindex="-1">All access needs</h2>
+      <ul class="needs">
+      <li class="card tile">
+        <a href="everyone">
+          <span class="heading-secondary">Dos for </span>
+            Everyone
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="autistic-spectrum">
+          <span class="heading-secondary">Design for users on the </span>
+            Autistic spectrum
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="screen-readers">
+          <span class="heading-secondary">Design for users of </span>
+            Screen readers
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-vision">
+          <span class="heading-secondary">Design for users with </span>
+            Low vision
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="physical-or-motor-disabilities">
+          <span class="heading-secondary">Design for users with </span>
+            Physical or motor disabilities
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="d-deaf-or-hard-of-hearing" aria-current="page">
+          <span class="current">This page</span>
+          <span class="heading-secondary">Design for users who are </span>
+            D/deaf or hard of hearing
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="dyslexia">
+          <span class="heading-secondary">Design for users with </span>
+            Dyslexia
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="anxiety">
+          <span class="heading-secondary">Design for users with </span>
+            Anxiety
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="low-literacy">
+          <span class="heading-secondary">Design for users with </span>
+            Low literacy
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="limited-english">
+          <span class="heading-secondary">Design for users with </span>
+            Limited English
+        </a>
+      </li>
+      <li class="card tile">
+        <a href="acting-for-someone">
+          <span class="heading-secondary">Design for users who are </span>
+            Acting for someone else
+        </a>
+      </li>
+</ul>
+
+    </nav>
+    
     <footer>
       <p>
-      Thanks to <a href="https://twitter.com/krwpn?lang=en">@krwpn</a> &mdash; the creator of the <a href="https://github.com/UKHomeOffice/posters">original access needs posters</a>.
+        Design for inclusion by Charles RT. First made in 2017, updated in 2026. Most of the dos and don'ts are adapted from the <a href="https://github.com/UKHomeOffice/posters">Home Office access needs posters</a> by Karwai Pun. You can share and adapt it under the <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence</a>.
+      </p>
+      <p>
+        <a href="words">Words we use</a>. <a href="accessibility">Accessibility statement</a>. <a href="https://github.com/charlesrt/design-for-inclusion/issues">Suggest a change or report a problem on GitHub</a>.
       </p>
     </footer>
   </div>
-</nav>
+</div>
 
 
+  <script src="colours.js"></script>
 </body>
 </html>
